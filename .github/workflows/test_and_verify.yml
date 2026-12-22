@@ -44,7 +44,7 @@ jobs:
           cache-dependency-path: web/package-lock.json
 
       - name: Install web dependencies
-        run: npm ci
+        run: npm install --legacy-peer-deps
 
       - name: Type-check and build Next.js 15 app
         run: npm run build
