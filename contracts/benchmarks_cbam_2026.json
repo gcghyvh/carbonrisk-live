@@ -1,0 +1,102 @@
+{
+  "regime": "EU_CBAM_BORDER",
+  "contract_version": "1.0.0",
+  "legal_basis": [
+    "Regulation (EU) 2023/956",
+    "Regulation (EU) 2025/2083",
+    "Commission Implementing Regulation (EU) 2025/2620",
+    "Commission Implementing Regulation (EU) 2026/1740",
+    "Commission Implementing Regulation (EU) 2026/2498"
+  ],
+  "effective_period": "2026-2034",
+  "eur_lex_url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en",
+  "strictly_separate_from": "EU_ETS_DOMESTIC",
+  "settlement_deadline": "Annual surrender by September 30 of following year (Sept 30, 2027 for 2026 imports)",
+  "notes": "CBAM-specific free-allocation adjustment benchmarks across 570 CN codes (core subset encoded below). NEVER substitute with EU ETS domestic benchmarks.",
+  "anchor_price": {
+    "value": 82.32,
+    "currency": "EUR",
+    "unit": "EUR/tCO2e",
+    "source": "EU Commission Q3 2026 CBAM Certificate Reference (via GreenCalculus CC BY 4.0 CSV)",
+    "source_release_date": "2026-12-14T12:00:00Z",
+    "latency_class": "daily_market_price",
+    "license": "CC BY 4.0"
+  },
+  "benchmarks_tco2e_per_t": {
+    "grey_clinker": 0.666,
+    "hydrogen": 5.089,
+    "steel_cn7208_bf_bof": 1.370,
+    "steel_cn7208_dri_eaf": 0.481,
+    "steel_cn7208_scrap_eaf": 0.072
+  },
+  "benchmark_metadata": {
+    "grey_clinker": {
+      "label": "Grey clinker (CN 2523 10 00)",
+      "cn_code": "25231000",
+      "unit": "tCO2e/t",
+      "regulation": "IR (EU) 2025/2620"
+    },
+    "hydrogen": {
+      "label": "Pure hydrogen (CN 2804 10 00)",
+      "cn_code": "28041000",
+      "unit": "tCO2e/t",
+      "regulation": "IR (EU) 2025/2620"
+    },
+    "steel_cn7208_bf_bof": {
+      "label": "Hot-rolled flat steel (CN 7208) — BF/BOF",
+      "cn_code": "7208",
+      "unit": "tCO2e/t",
+      "regulation": "IR (EU) 2025/2620"
+    },
+    "steel_cn7208_dri_eaf": {
+      "label": "Hot-rolled flat steel (CN 7208) — DRI/EAF",
+      "cn_code": "7208",
+      "unit": "tCO2e/t",
+      "regulation": "IR (EU) 2025/2620"
+    },
+    "steel_cn7208_scrap_eaf": {
+      "label": "Hot-rolled flat steel (CN 7208) — Scrap/EAF",
+      "cn_code": "7208",
+      "unit": "tCO2e/t",
+      "regulation": "IR (EU) 2025/2620"
+    }
+  },
+  "free_allocation_phase_in_factor": {
+    "2026": 0.975,
+    "2027": 0.950,
+    "2028": 0.900,
+    "2029": 0.775,
+    "2030": 0.515,
+    "2031": 0.390,
+    "2032": 0.265,
+    "2033": 0.140,
+    "2034": 0.000
+  },
+  "cement_default_penalty_markup": {
+    "2026": 0.10,
+    "2027": 0.20,
+    "2028": 0.20,
+    "2029": 0.20,
+    "2030": 0.20,
+    "2031": 0.20,
+    "2032": 0.20,
+    "2033": 0.20,
+    "2034": 0.20
+  },
+  "third_country_credit_regulation": "Commission Implementing Regulation (EU) 2026/2498",
+  "scc_rff_give_reference": {
+    "model": "RFF GIVE (Rennert et al., 2022)",
+    "currency": "USD",
+    "presets": {
+      "central_2pct": { "value": 185.0, "discount_rate": 0.02, "label": "$185/tCO2 (2.0% GIVE Central)" },
+      "give_3pct": { "value": 80.0, "discount_rate": 0.03, "label": "$80/tCO2 (3.0% GIVE)" },
+      "legacy_3pct": { "value": 51.0, "discount_rate": 0.03, "label": "$51/tCO2 (Legacy 3.0% Baseline)" }
+    },
+    "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+  },
+  "annotation_refs": [
+    "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+    "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+    "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+  ]
+}

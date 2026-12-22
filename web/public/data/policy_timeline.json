@@ -1,0 +1,92 @@
+[
+  {
+    "year": 2026,
+    "f_free": 0.975,
+    "cbam_covered_pct": 2.5,
+    "cement_mu_penal_pct": 10.0,
+    "eua_price_proj_eur": 80.86,
+    "cbam_price_proj_eur": 82.32,
+    "milestone": "CBAM Definitive Regime & IR 2026/1412 Start (+10% cement default)",
+    "annotation_ref": "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+  },
+  {
+    "year": 2027,
+    "f_free": 0.95,
+    "cbam_covered_pct": 5.0,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 84.5,
+    "cbam_price_proj_eur": 86.02,
+    "milestone": "IR 2026/1740: Cement Penalty Escalates to +20%; First Surrender Sept 30",
+    "annotation_ref": "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty"
+  },
+  {
+    "year": 2028,
+    "f_free": 0.9,
+    "cbam_covered_pct": 10.0,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 88.3,
+    "cbam_price_proj_eur": 89.9,
+    "milestone": null,
+    "annotation_ref": null
+  },
+  {
+    "year": 2029,
+    "f_free": 0.775,
+    "cbam_covered_pct": 22.5,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 92.27,
+    "cbam_price_proj_eur": 93.94,
+    "milestone": null,
+    "annotation_ref": null
+  },
+  {
+    "year": 2030,
+    "f_free": 0.515,
+    "cbam_covered_pct": 48.5,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 96.43,
+    "cbam_price_proj_eur": 98.17,
+    "milestone": "CBAM Phase-In Steepens (f_free=51.5%)",
+    "annotation_ref": "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+  },
+  {
+    "year": 2031,
+    "f_free": 0.39,
+    "cbam_covered_pct": 61.0,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 100.77,
+    "cbam_price_proj_eur": 102.59,
+    "milestone": null,
+    "annotation_ref": null
+  },
+  {
+    "year": 2032,
+    "f_free": 0.265,
+    "cbam_covered_pct": 73.5,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 105.3,
+    "cbam_price_proj_eur": 107.2,
+    "milestone": null,
+    "annotation_ref": null
+  },
+  {
+    "year": 2033,
+    "f_free": 0.14,
+    "cbam_covered_pct": 86.0,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 110.04,
+    "cbam_price_proj_eur": 112.03,
+    "milestone": null,
+    "annotation_ref": null
+  },
+  {
+    "year": 2034,
+    "f_free": 0.0,
+    "cbam_covered_pct": 100.0,
+    "cement_mu_penal_pct": 20.0,
+    "eua_price_proj_eur": 114.99,
+    "cbam_price_proj_eur": 117.07,
+    "milestone": "100% CBAM Coverage (f_free=0.0%)",
+    "annotation_ref": "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+  }
+]

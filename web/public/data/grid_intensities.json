@@ -1,0 +1,74 @@
+[
+  {
+    "country_iso3": "DEU",
+    "region": "Germany",
+    "intensity_gco2_kwh": 321.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "FRA",
+    "region": "France",
+    "intensity_gco2_kwh": 49.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "POL",
+    "region": "Poland",
+    "intensity_gco2_kwh": 612.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "ITA",
+    "region": "Italy",
+    "intensity_gco2_kwh": 268.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "ESP",
+    "region": "Spain",
+    "intensity_gco2_kwh": 148.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "NLD",
+    "region": "Netherlands",
+    "intensity_gco2_kwh": 241.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "TUR",
+    "region": "Turkiye",
+    "intensity_gco2_kwh": 424.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "IND",
+    "region": "India",
+    "intensity_gco2_kwh": 688.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "CHN",
+    "region": "China",
+    "intensity_gco2_kwh": 549.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "USA",
+    "region": "United States",
+    "intensity_gco2_kwh": 352.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "BRA",
+    "region": "Brazil",
+    "intensity_gco2_kwh": 84.0,
+    "source_release_date": "2026-10-01"
+  },
+  {
+    "country_iso3": "EGY",
+    "region": "Egypt",
+    "intensity_gco2_kwh": 476.0,
+    "source_release_date": "2026-10-01"
+  }
+]

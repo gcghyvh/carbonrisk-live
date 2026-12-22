@@ -1,0 +1,58 @@
+{
+  "regime": "EU_ETS_DOMESTIC",
+  "contract_version": "1.0.0",
+  "legal_basis": [
+    "Directive 2003/87/EC",
+    "Commission Implementing Regulation (EU) 2026/1412"
+  ],
+  "effective_period": "2026-2030",
+  "eur_lex_url": "https://eur-lex.europa.eu/eli/reg_impl/2026/1412/oj/eng",
+  "strictly_separate_from": "EU_CBAM_BORDER",
+  "settlement_deadline": "Annual surrender by April 30",
+  "notes": "Phase 4 revised free-allocation benchmarks for domestic EU installations (52 benchmarks total; core heavy-industry subset encoded below). NEVER merge with EU CBAM import benchmarks.",
+  "anchor_price": {
+    "value": 80.86,
+    "currency": "EUR",
+    "unit": "EUR/tCO2e",
+    "source": "EEX Primary Market Auction Spot Report",
+    "source_release_date": "2026-12-14T11:00:00Z",
+    "latency_class": "daily_market_price",
+    "license": "Official Public Law / Free Official Data"
+  },
+  "cross_sectoral_correction_factor": {
+    "2026": 1.0,
+    "2027": 1.0,
+    "2028": 1.0,
+    "2029": 1.0,
+    "2030": 1.0
+  },
+  "benchmarks_tco2e_per_t": {
+    "hot_metal": 1.248,
+    "grey_clinker": 0.656,
+    "aluminium": 1.423,
+    "hydrogen": 7.980
+  },
+  "benchmark_metadata": {
+    "hot_metal": {
+      "label": "Hot metal (integrated steel)",
+      "unit": "tCO2e/t",
+      "includes_indirect": false
+    },
+    "grey_clinker": {
+      "label": "Grey clinker (cement)",
+      "unit": "tCO2e/t",
+      "includes_indirect": false
+    },
+    "aluminium": {
+      "label": "Unwrought unalloyed aluminium",
+      "unit": "tCO2e/t",
+      "includes_indirect": true
+    },
+    "hydrogen": {
+      "label": "Hydrogen (domestic EU ETS benchmark)",
+      "unit": "tCO2e/t",
+      "includes_indirect": true
+    }
+  },
+  "annotation_ref": "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+}

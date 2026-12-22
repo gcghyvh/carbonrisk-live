@@ -1,0 +1,48 @@
+{
+  "contract_version": "1.0.0",
+  "effective_date": "2025-10-07",
+  "description": "Dual-basis GWP-100 conversion factors for CarbonRisk Live. Raw gas masses are stored separately and converted dynamically.",
+  "gases": [
+    "co2",
+    "ch4_fossil",
+    "ch4_biogenic",
+    "n2o",
+    "nf3",
+    "sf6"
+  ],
+  "bases": {
+    "statutory_ghg_protocol_v2": {
+      "id": "statutory_ghg_protocol_v2",
+      "label": "GHG Protocol 2024 (AR6 2021 Statutory)",
+      "short_label": "GHG Protocol 2024",
+      "citation": "GHG Protocol GWP Table v2.0 (Aug 2024) / IPCC AR6 WGI (2021) default / ESRS E1 / CDP",
+      "source_url": "https://greencalculus.com/data/ipcc-ar6-gwp-values/",
+      "co2_radiative_efficiency_w_m2_ppb": 1.33e-5,
+      "factors": {
+        "co2": 1.0,
+        "ch4_fossil": 29.8,
+        "ch4_biogenic": 27.0,
+        "n2o": 273.0,
+        "nf3": 17400.0,
+        "sf6": 24300.0
+      }
+    },
+    "science_ipcc_ar6_errata_2025": {
+      "id": "science_ipcc_ar6_errata_2025",
+      "label": "IPCC AR6 WGI Oct 7, 2025 Errata (Table 7.15)",
+      "short_label": "IPCC Oct 2025 Errata",
+      "citation": "IPCC AR6 WGI Errata (Version 7 October 2025), Table 7.15 radiative efficiency recalibration",
+      "source_url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf",
+      "co2_radiative_efficiency_w_m2_ppb": 1.39e-5,
+      "factors": {
+        "co2": 1.0,
+        "ch4_fossil": 28.1,
+        "ch4_biogenic": 27.0,
+        "n2o": 267.0,
+        "nf3": 16800.0,
+        "sf6": 24300.0
+      }
+    }
+  },
+  "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+}

@@ -1,0 +1,454 @@
+{
+  "fetched_at": "2026-12-21T09:44:03+00:00",
+  "noaa_co2_mlo_ppm": {
+    "latest_value": 429.18,
+    "latest_period": "2026-11",
+    "yoy_delta": 2.72,
+    "series_24m": [
+      {
+        "period": "2024-12",
+        "value": 425.4
+      },
+      {
+        "period": "2025-01",
+        "value": 426.65
+      },
+      {
+        "period": "2025-02",
+        "value": 427.09
+      },
+      {
+        "period": "2025-03",
+        "value": 428.15
+      },
+      {
+        "period": "2025-04",
+        "value": 429.64
+      },
+      {
+        "period": "2025-05",
+        "value": 430.51
+      },
+      {
+        "period": "2025-06",
+        "value": 429.61
+      },
+      {
+        "period": "2025-07",
+        "value": 427.87
+      },
+      {
+        "period": "2025-08",
+        "value": 425.48
+      },
+      {
+        "period": "2025-09",
+        "value": 424.37
+      },
+      {
+        "period": "2025-10",
+        "value": 424.87
+      },
+      {
+        "period": "2025-11",
+        "value": 426.46
+      },
+      {
+        "period": "2025-12",
+        "value": 427.49
+      },
+      {
+        "period": "2026-01",
+        "value": 428.62
+      },
+      {
+        "period": "2026-02",
+        "value": 429.35
+      },
+      {
+        "period": "2026-03",
+        "value": 430.15
+      },
+      {
+        "period": "2026-04",
+        "value": 431.12
+      },
+      {
+        "period": "2026-05",
+        "value": 432.34
+      },
+      {
+        "period": "2026-06",
+        "value": 431.43
+      },
+      {
+        "period": "2026-07",
+        "value": 429.13
+      },
+      {
+        "period": "2026-08",
+        "value": 427.55
+      },
+      {
+        "period": "2026-09",
+        "value": 426.07
+      },
+      {
+        "period": "2026-10",
+        "value": 426.69
+      },
+      {
+        "period": "2026-11",
+        "value": 429.18
+      }
+    ]
+  },
+  "noaa_ch4_gl_ppb": {
+    "latest_value": 1933.73,
+    "latest_period": "2026-08",
+    "yoy_delta": 2.44,
+    "series_24m": [
+      {
+        "period": "2024-09",
+        "value": 1934.3
+      },
+      {
+        "period": "2024-10",
+        "value": 1940.74
+      },
+      {
+        "period": "2024-11",
+        "value": 1940.16
+      },
+      {
+        "period": "2024-12",
+        "value": 1937.71
+      },
+      {
+        "period": "2025-01",
+        "value": 1935.82
+      },
+      {
+        "period": "2025-02",
+        "value": 1934.45
+      },
+      {
+        "period": "2025-03",
+        "value": 1934.03
+      },
+      {
+        "period": "2025-04",
+        "value": 1934.6
+      },
+      {
+        "period": "2025-05",
+        "value": 1933.22
+      },
+      {
+        "period": "2025-06",
+        "value": 1929.02
+      },
+      {
+        "period": "2025-07",
+        "value": 1927.03
+      },
+      {
+        "period": "2025-08",
+        "value": 1931.29
+      },
+      {
+        "period": "2025-09",
+        "value": 1939.33
+      },
+      {
+        "period": "2025-10",
+        "value": 1945.02
+      },
+      {
+        "period": "2025-11",
+        "value": 1945.41
+      },
+      {
+        "period": "2025-12",
+        "value": 1942.43
+      },
+      {
+        "period": "2026-01",
+        "value": 1940.22
+      },
+      {
+        "period": "2026-02",
+        "value": 1938.92
+      },
+      {
+        "period": "2026-03",
+        "value": 1937.09
+      },
+      {
+        "period": "2026-04",
+        "value": 1937.74
+      },
+      {
+        "period": "2026-05",
+        "value": 1938.13
+      },
+      {
+        "period": "2026-06",
+        "value": 1933.49
+      },
+      {
+        "period": "2026-07",
+        "value": 1930.19
+      },
+      {
+        "period": "2026-08",
+        "value": 1933.73
+      }
+    ]
+  },
+  "open_meteo_hubs": [
+    {
+      "iso3": "USA",
+      "city": "Washington D.C.",
+      "lat": 38.9,
+      "lon": -77.04,
+      "carbon_dioxide_ppm": 455,
+      "methane_ug_m3": 1428.0,
+      "nitrogen_dioxide_ug_m3": 14.0,
+      "pm2_5_ug_m3": 6.7,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "CAN",
+      "city": "Toronto",
+      "lat": 43.65,
+      "lon": -79.38,
+      "carbon_dioxide_ppm": 451,
+      "methane_ug_m3": 1432.0,
+      "nitrogen_dioxide_ug_m3": 13.4,
+      "pm2_5_ug_m3": 2.1,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "BRA",
+      "city": "S\u00e3o Paulo",
+      "lat": -23.55,
+      "lon": -46.63,
+      "carbon_dioxide_ppm": 455,
+      "methane_ug_m3": 2397.0,
+      "nitrogen_dioxide_ug_m3": 17.8,
+      "pm2_5_ug_m3": 19.9,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "DEU",
+      "city": "Berlin",
+      "lat": 52.52,
+      "lon": 13.41,
+      "carbon_dioxide_ppm": 485,
+      "methane_ug_m3": 1461.0,
+      "nitrogen_dioxide_ug_m3": 36.2,
+      "pm2_5_ug_m3": 16.9,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "SAU",
+      "city": "Riyadh",
+      "lat": 24.71,
+      "lon": 46.68,
+      "carbon_dioxide_ppm": 473,
+      "methane_ug_m3": 1565.0,
+      "nitrogen_dioxide_ug_m3": 31.9,
+      "pm2_5_ug_m3": 122.9,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "ZAF",
+      "city": "Johannesburg",
+      "lat": -26.2,
+      "lon": 28.05,
+      "carbon_dioxide_ppm": 445,
+      "methane_ug_m3": 1326.0,
+      "nitrogen_dioxide_ug_m3": 3.3,
+      "pm2_5_ug_m3": 20.9,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "NGA",
+      "city": "Lagos",
+      "lat": 6.52,
+      "lon": 3.38,
+      "carbon_dioxide_ppm": 460,
+      "methane_ug_m3": 1473.0,
+      "nitrogen_dioxide_ug_m3": 3.5,
+      "pm2_5_ug_m3": 103.4,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "IND",
+      "city": "New Delhi",
+      "lat": 28.61,
+      "lon": 77.21,
+      "carbon_dioxide_ppm": 455,
+      "methane_ug_m3": 1657.0,
+      "nitrogen_dioxide_ug_m3": 24.4,
+      "pm2_5_ug_m3": 74.5,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "CHN",
+      "city": "Beijing",
+      "lat": 39.9,
+      "lon": 116.41,
+      "carbon_dioxide_ppm": 574,
+      "methane_ug_m3": 2493.0,
+      "nitrogen_dioxide_ug_m3": 70.5,
+      "pm2_5_ug_m3": 208.6,
+      "observed_at": "2026-12-21T09:00"
+    },
+    {
+      "iso3": "AUS",
+      "city": "Sydney",
+      "lat": -33.87,
+      "lon": 151.21,
+      "carbon_dioxide_ppm": 442,
+      "methane_ug_m3": 1322.0,
+      "nitrogen_dioxide_ug_m3": 10.2,
+      "pm2_5_ug_m3": 12.7,
+      "observed_at": "2026-12-21T09:00"
+    }
+  ],
+  "crossref_verified_dois": [
+    {
+      "doi": "10.1038/s41586-022-05224-9",
+      "label": "RFF GIVE Social Cost of Carbon (Nature 2022)",
+      "title": "Comprehensive evidence implies a higher social cost of CO2",
+      "publisher": "Springer Science and Business Media LLC",
+      "cited_by_count": 1022,
+      "url": "https://doi.org/10.1038/s41586-022-05224-9",
+      "verified": true
+    },
+    {
+      "doi": "10.5194/essd-16-2625-2024",
+      "label": "Global Carbon Budget 2023 (ESSD 2024)",
+      "title": "Indicators of Global Climate Change 2023: annual update of key indicators of the state of the climate system and human influence",
+      "publisher": "Copernicus GmbH",
+      "cited_by_count": 345,
+      "url": "https://doi.org/10.5194/essd-16-2625-2024",
+      "verified": true
+    },
+    {
+      "doi": "10.5194/essd-14-4811-2022",
+      "label": "Global Carbon Budget 2022 (ESSD 2022)",
+      "title": "Global Carbon Budget 2022",
+      "publisher": "Copernicus GmbH",
+      "cited_by_count": 1785,
+      "url": "https://doi.org/10.5194/essd-14-4811-2022",
+      "verified": true
+    }
+  ],
+  "source_health": [
+    {
+      "source": "NOAA GML Mauna Loa CO\u2082",
+      "url": "https://gml.noaa.gov/ccgg/trends/",
+      "status": "live",
+      "http_code": 200,
+      "fetched_at": "2026-12-21T09:44:04+00:00",
+      "license": "CC0 Public Domain"
+    },
+    {
+      "source": "NOAA GML Global CH\u2084",
+      "url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+      "status": "live",
+      "http_code": 200,
+      "fetched_at": "2026-12-21T09:44:05+00:00",
+      "license": "CC0 Public Domain"
+    },
+    {
+      "source": "World Bank / EDGAR CO\u2082",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&per_page=400&mrnev=1",
+      "status": "live",
+      "http_code": 200,
+      "countries": 247,
+      "upstream_updated": "2026-12-16",
+      "fetched_at": "2026-12-21T09:44:06+00:00",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "World Bank Renewable Energy %",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=400&mrnev=1",
+      "status": "live",
+      "http_code": 200,
+      "countries": 256,
+      "upstream_updated": "2026-12-16",
+      "fetched_at": "2026-12-21T09:44:06+00:00",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "World Bank Forest Area %",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=400&mrnev=1",
+      "status": "live",
+      "http_code": 200,
+      "countries": 258,
+      "upstream_updated": "2026-12-16",
+      "fetched_at": "2026-12-21T09:44:06+00:00",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "World Bank PM2.5 Air Pollution",
+      "url": "https://api.worldbank.org/v2/country/all/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=400&mrnev=1",
+      "status": "live",
+      "http_code": 200,
+      "countries": 244,
+      "upstream_updated": "2026-12-16",
+      "fetched_at": "2026-12-21T09:44:06+00:00",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "OWID / Global Carbon Project",
+      "url": "https://catalog.ourworldindata.org/emissions/owid_co2/owid_co2.csv",
+      "status": "live",
+      "http_code": 200,
+      "countries": 220,
+      "fetched_at": "2026-12-21T09:44:06+00:00",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "Climate TRACE v6 Country API",
+      "url": "https://climatetrace.org/explore",
+      "status": "live",
+      "countries": 163,
+      "batch_errors": 0,
+      "fetched_at": "2026-12-21T09:44:12+00:00",
+      "license": "CC BY 4.0"
+    },
+    {
+      "source": "Open-Meteo Air Quality (Copernicus CAMS)",
+      "url": "https://open-meteo.com/en/docs/air-quality-api",
+      "status": "live",
+      "http_code": 200,
+      "locations": 10,
+      "fetched_at": "2026-12-21T09:44:13+00:00",
+      "license": "CC BY 4.0 (Non-Commercial Free)"
+    },
+    {
+      "source": "Crossref REST API Polite Pool",
+      "url": "https://api.crossref.org/",
+      "status": "live",
+      "verified_dois": 3,
+      "total_dois": 3,
+      "fetched_at": "2026-12-21T09:44:13+00:00",
+      "license": "CC0 / Open Metadata"
+    }
+  ],
+  "sources_live_count": 10,
+  "sources_total_count": 10,
+  "triangulation_summary": {
+    "CONFIRMED": 39,
+    "MODERATE_VARIANCE": 32,
+    "DIVERGENT": 92,
+    "SINGLE_SOURCE": 0,
+    "UNAVAILABLE": 0
+  },
+  "total_countries": 163
+}

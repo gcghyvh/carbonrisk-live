@@ -1,0 +1,50 @@
+name: Daily Zero-Budget Data Sync
+
+on:
+  schedule:
+    # Runs daily at 04:15 UTC (keeps free tiers active & refreshes live open data)
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync_and_verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+      OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+      CROSSREF_MAILTO: ${{ secrets.CROSSREF_MAILTO }}
+      EMBER_API_KEY: ${{ secrets.EMBER_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Refresh local static facility & contract seeds
+        run: python pipeline/seed_local_data.py
+
+      - name: Run live multi-source triangulation (same-year aligned + SHA-256 manifest)
+        run: python pipeline/live_triangulator.py
+
+      - name: Enrich Climate TRACE v6 rankings, subsectors, CH4 splits & assets
+        run: python pipeline/climate_trace_enrich.py
+
+      - name: Ingest live peer-reviewed literature (OpenAlex $0.20 cap + Crossref fallback)
+        run: python pipeline/ingest_live_literature.py
+
+      - name: Run full verification suite (Gates 1-4 + corroboration + correlated VaR)
+        run: pytest --cov=quant --cov-report=term-missing

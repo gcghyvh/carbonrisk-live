@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://carbonrisk.live/contracts/schema.json",
+  "title": "CarbonRiskLiveCanonicalRecord",
+  "description": "Canonical schema for verified emissions records, literature-derived emission factors, and multi-regime valuation entries in CarbonRisk Live.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "record_type",
+    "name",
+    "sector",
+    "country_iso3",
+    "source_name",
+    "source_release_date",
+    "ingested_at",
+    "latency_class",
+    "verification_status",
+    "annotation_refs"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[a-zA-Z0-9._:/-]+$"
+    },
+    "record_type": {
+      "type": "string",
+      "enum": ["facility_emission", "literature_factor", "market_price", "grid_intensity"]
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "sector": { "type": "string", "minLength": 1 },
+    "subsector": { "type": "string" },
+    "country_iso3": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "coordinates": {
+      "type": "object",
+      "required": ["lon", "lat"],
+      "properties": {
+        "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+        "lat": { "type": "number", "minimum": -90, "maximum": 90 }
+      },
+      "additionalProperties": false
+    },
+    "source_name": { "type": "string", "minLength": 1 },
+    "source_url": { "type": "string" },
+    "source_release_date": {
+      "type": "string",
+      "description": "ISO 8601 date or UTC timestamp assigned by the upstream data provider."
+    },
+    "ingested_at": {
+      "type": "string",
+      "description": "ISO 8601 UTC timestamp recording pipeline ingestion."
+    },
+    "latency_class": {
+      "type": "string",
+      "enum": ["monthly_inventory", "daily_literature", "daily_market_price"]
+    },
+    "raw_gas_masses_t": {
+      "type": "object",
+      "description": "Raw physical greenhouse gas masses in metric tonnes. Never store pre-aggregated CO2e only.",
+      "required": [
+        "mass_co2_t",
+        "mass_ch4_fossil_t",
+        "mass_ch4_biogenic_t",
+        "mass_n2o_t",
+        "mass_nf3_t",
+        "mass_sf6_t"
+      ],
+      "properties": {
+        "mass_co2_t": { "type": "number", "minimum": 0 },
+        "mass_ch4_fossil_t": { "type": "number", "minimum": 0 },
+        "mass_ch4_biogenic_t": { "type": "number", "minimum": 0 },
+        "mass_n2o_t": { "type": "number", "minimum": 0 },
+        "mass_nf3_t": { "type": "number", "minimum": 0 },
+        "mass_sf6_t": { "type": "number", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "activity_t": { "type": "number", "minimum": 0 },
+    "activity_unit": { "type": "string" },
+    "product_key_ets": { "type": ["string", "null"] },
+    "product_key_cbam": { "type": ["string", "null"] },
+    "cn_code": { "type": ["string", "null"] },
+    "is_eu_domestic": { "type": "boolean" },
+    "is_default_value": { "type": "boolean" },
+    "third_country_carbon_credit_eur": { "type": "number", "minimum": 0 },
+    "emission_factor": {
+      "type": "object",
+      "properties": {
+        "value": { "type": "number", "minimum": 0 },
+        "unit": { "type": "string" },
+        "ci_lower": { "type": ["number", "null"] },
+        "ci_upper": { "type": ["number", "null"] },
+        "sample_size_n": { "type": ["integer", "null"], "minimum": 0 },
+        "has_dispersion": { "type": "boolean" },
+        "has_functional_unit": { "type": "boolean" },
+        "evidence_quote": { "type": "string" }
+      }
+    },
+    "doi": { "type": ["string", "null"] },
+    "publication_type": { "type": ["string", "null"] },
+    "rcs_score": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "rcs_breakdown": {
+      "type": "object",
+      "properties": {
+        "s_method": { "type": "number", "minimum": 0, "maximum": 100 },
+        "s_stat": { "type": "number", "minimum": 0, "maximum": 100 },
+        "s_sample": { "type": "number", "minimum": 0, "maximum": 100 },
+        "s_open": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["VERIFIED", "UNVERIFIED_QUALITATIVE"]
+    },
+    "failure_reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "annotation_refs": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "price_meta": {
+      "type": "object",
+      "properties": {
+        "currency": { "type": "string", "enum": ["EUR", "USD"] },
+        "price_per_tco2e": { "type": "number", "minimum": 0 },
+        "stale_price": { "type": "boolean" },
+        "age_hours": { "type": "number", "minimum": 0 }
+      }
+    }
+  },
+  "additionalProperties": true
+}

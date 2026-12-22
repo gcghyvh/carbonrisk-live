@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #0f1115;
+  --bg-surface: #161920;
+  --bg-subtle: #1c2029;
+  --border-hairline: #262b34;
+  --ink-primary: #ededee;
+  --ink-muted: #8e95a2;
+  --accent-warm: #e8c77b;
+}
+
+html,
+body {
+  background-color: #0f1115;
+  color: #ededee;
+  min-height: 100%;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid #e8c77b;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.katex {
+  color: #ededee;
+  font-size: 0.86rem;
+}
+
+.katex-display {
+  margin: 0.4rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 0.2rem;
+}

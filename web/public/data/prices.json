@@ -1,0 +1,48 @@
+[
+  {
+    "id": "price-eex-eua-2026",
+    "regime": "EU_ETS_DOMESTIC",
+    "instrument": "EUA Primary Auction Clearing",
+    "currency": "EUR",
+    "price_per_tco2e": 80.86,
+    "source_name": "EEX Primary Market Auction Spot Report",
+    "license": "Official Public Law / Free Official Data",
+    "source_release_date": "2026-12-14T11:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "daily_market_price",
+    "stale_price": true,
+    "age_hours": 164.0,
+    "annotation_ref": "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+  },
+  {
+    "id": "price-eu-cbam-q3-2026",
+    "regime": "EU_CBAM_BORDER",
+    "instrument": "EU CBAM Certificate (Q3 2026 Ref)",
+    "currency": "EUR",
+    "price_per_tco2e": 82.32,
+    "source_name": "EU Commission Q3 2026 CBAM Certificate Reference (via GreenCalculus CC BY 4.0 CSV)",
+    "license": "CC BY 4.0",
+    "source_release_date": "2026-12-14T12:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "daily_market_price",
+    "stale_price": true,
+    "age_hours": 163.0,
+    "annotation_ref": "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+  },
+  {
+    "id": "price-rff-give-central",
+    "regime": "SCC_RFF_GIVE",
+    "instrument": "RFF GIVE Social Cost of Carbon (2.0% Ramsey)",
+    "currency": "USD",
+    "price_per_tco2e": 185.0,
+    "source_name": "Resources for the Future GIVE Model (Rennert et al., 2022)",
+    "license": "Open Source / Academic",
+    "source_release_date": "2022-09-01T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "daily_market_price",
+    "stale_price": false,
+    "age_hours": 0.0,
+    "note": "Static peer-reviewed IAM social cost parameter; not a traded market tick.",
+    "annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+  }
+]

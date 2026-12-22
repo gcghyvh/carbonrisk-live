@@ -1,0 +1,1770 @@
+[
+  {
+    "record_id": "trace-deu-steel-001",
+    "name": "Duisburg Integrated Steel Works",
+    "sector": "Iron & Steel",
+    "subsector": "BF/BOF Integrated",
+    "country_iso3": "DEU",
+    "coordinates": {
+      "lon": 6.7623,
+      "lat": 51.4344
+    },
+    "activity_t": 4200000,
+    "activity_unit": "t hot metal",
+    "product_key_ets": "hot_metal",
+    "product_key_cbam": "steel_cn7208_bf_bof",
+    "cn_code": "7208",
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 7420000,
+      "mass_ch4_fossil_t": 14200,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 310,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.11,
+    "sparkline_2026": [
+      7.51,
+      7.46,
+      7.62,
+      7.58,
+      7.49,
+      7.42
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 7927790.0,
+      "errata_tco2e": 7901790.0,
+      "delta_tco2e": -26000.0,
+      "gwp_basis_delta_pct": -0.328,
+      "statutory_breakdown_tco2e": {
+        "co2": 7420000.0,
+        "ch4_fossil": 423160.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 84630.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 7420000.0,
+        "ch4_fossil": 399020.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 82770.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hot_metal",
+      "year": 2026,
+      "actual_emissions_tco2e": 7927790.0,
+      "activity_t": 4200000.0,
+      "benchmark_tco2e_per_t": 1.248,
+      "free_allocation_tco2e": 5241600.0,
+      "taxable_emissions_tco2e": 2686190.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 217205323.4,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "steel_cn7208_bf_bof",
+      "year": 2026,
+      "import_mass_t": 4200000.0,
+      "see_tco2e_per_t": 1.887569,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 1.37,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 1.887569,
+      "free_deduction_per_t": 1.33575,
+      "gross_liability_eur": 190788124.8,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 190788124.8,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 7927790.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 1466641150.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 7927790.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 634223200.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 7927790.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 404317290.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-fra-cement-002",
+    "name": "Gargenville Grey Clinker Kiln",
+    "sector": "Cement & Clinker",
+    "subsector": "Grey Clinker",
+    "country_iso3": "FRA",
+    "coordinates": {
+      "lon": 1.8102,
+      "lat": 48.9918
+    },
+    "activity_t": 1850000,
+    "activity_unit": "t grey clinker",
+    "product_key_ets": "grey_clinker",
+    "product_key_cbam": "grey_clinker",
+    "cn_code": "25231000",
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 1490000,
+      "mass_ch4_fossil_t": 2100,
+      "mass_ch4_biogenic_t": 450,
+      "mass_n2o_t": 120,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.09,
+    "sparkline_2026": [
+      1.54,
+      1.51,
+      1.5,
+      1.48,
+      1.49,
+      1.49
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 1597490.0,
+      "errata_tco2e": 1593200.0,
+      "delta_tco2e": -4290.0,
+      "gwp_basis_delta_pct": -0.2685,
+      "statutory_breakdown_tco2e": {
+        "co2": 1490000.0,
+        "ch4_fossil": 62580.0,
+        "ch4_biogenic": 12150.0,
+        "n2o": 32760.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 1490000.0,
+        "ch4_fossil": 59010.0,
+        "ch4_biogenic": 12150.0,
+        "n2o": 32040.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "grey_clinker",
+      "year": 2026,
+      "actual_emissions_tco2e": 1597490.0,
+      "activity_t": 1850000.0,
+      "benchmark_tco2e_per_t": 0.656,
+      "free_allocation_tco2e": 1213600.0,
+      "taxable_emissions_tco2e": 383890.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 31041345.4,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "grey_clinker",
+      "year": 2026,
+      "import_mass_t": 1850000.0,
+      "see_tco2e_per_t": 0.863508,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 0.666,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 0.863508,
+      "free_deduction_per_t": 0.64935,
+      "gross_liability_eur": 32614566.6,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 32614566.6,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 1597490.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 295535650.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1597490.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 127799200.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1597490.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 81471990.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-nld-h2-003",
+    "name": "Rotterdam Industrial Hydrogen Hub",
+    "sector": "Hydrogen & Chemicals",
+    "subsector": "SMR Hydrogen",
+    "country_iso3": "NLD",
+    "coordinates": {
+      "lon": 4.1325,
+      "lat": 51.9482
+    },
+    "activity_t": 310000,
+    "activity_unit": "t hydrogen",
+    "product_key_ets": "hydrogen",
+    "product_key_cbam": "hydrogen",
+    "cn_code": "28041000",
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 2690000,
+      "mass_ch4_fossil_t": 18400,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 85,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.14,
+    "sparkline_2026": [
+      2.72,
+      2.75,
+      2.71,
+      2.68,
+      2.7,
+      2.69
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 3261525.0,
+      "errata_tco2e": 3229735.0,
+      "delta_tco2e": -31790.0,
+      "gwp_basis_delta_pct": -0.9747,
+      "statutory_breakdown_tco2e": {
+        "co2": 2690000.0,
+        "ch4_fossil": 548320.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 23205.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 2690000.0,
+        "ch4_fossil": 517040.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 22695.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hydrogen",
+      "year": 2026,
+      "actual_emissions_tco2e": 3261525.0,
+      "activity_t": 310000.0,
+      "benchmark_tco2e_per_t": 7.98,
+      "free_allocation_tco2e": 2473800.0,
+      "taxable_emissions_tco2e": 787725.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 63695443.5,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "hydrogen",
+      "year": 2026,
+      "import_mass_t": 310000.0,
+      "see_tco2e_per_t": 10.521048,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 5.089,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 10.521048,
+      "free_deduction_per_t": 4.961775,
+      "gross_liability_eur": 141868209.42,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 141868209.42,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 3261525.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 603382125.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 3261525.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 260922000.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 3261525.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 166337775.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-deu-alum-004",
+    "name": "Neuss Primary Aluminium Smelter",
+    "sector": "Aluminium",
+    "subsector": "Unwrought Unalloyed",
+    "country_iso3": "DEU",
+    "coordinates": {
+      "lon": 6.6939,
+      "lat": 51.198
+    },
+    "activity_t": 480000,
+    "activity_unit": "t aluminium",
+    "product_key_ets": "aluminium",
+    "product_key_cbam": null,
+    "cn_code": "7601",
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 810000,
+      "mass_ch4_fossil_t": 620,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 95,
+      "mass_nf3_t": 1.8,
+      "mass_sf6_t": 2.4
+    },
+    "ci_rel_half_width": 0.13,
+    "sparkline_2026": [
+      0.84,
+      0.83,
+      0.82,
+      0.8,
+      0.81,
+      0.81
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 944051.0,
+      "errata_tco2e": 941347.0,
+      "delta_tco2e": -2704.0,
+      "gwp_basis_delta_pct": -0.2864,
+      "statutory_breakdown_tco2e": {
+        "co2": 810000.0,
+        "ch4_fossil": 18476.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 25935.0,
+        "nf3": 31320.0,
+        "sf6": 58320.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 810000.0,
+        "ch4_fossil": 17422.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 25365.0,
+        "nf3": 30240.0,
+        "sf6": 58320.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "aluminium",
+      "year": 2026,
+      "actual_emissions_tco2e": 944051.0,
+      "activity_t": 480000.0,
+      "benchmark_tco2e_per_t": 1.423,
+      "free_allocation_tco2e": 683040.0,
+      "taxable_emissions_tco2e": 261011.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 21105349.46,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": null,
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 944051.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 174649435.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 944051.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 75524080.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 944051.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 48146601.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+    ]
+  },
+  {
+    "record_id": "trace-tur-cement-005",
+    "name": "Marmara Export Clinker Plant (Default)",
+    "sector": "Cement & Clinker",
+    "subsector": "CBAM Default Import",
+    "country_iso3": "TUR",
+    "coordinates": {
+      "lon": 29.06,
+      "lat": 40.7667
+    },
+    "activity_t": 1200000,
+    "activity_unit": "t grey clinker",
+    "product_key_ets": "grey_clinker",
+    "product_key_cbam": "grey_clinker",
+    "cn_code": "25231000",
+    "is_eu_domestic": false,
+    "is_default_value": true,
+    "third_country_carbon_credit_eur": 1250000.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 1045000,
+      "mass_ch4_fossil_t": 1800,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 110,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.18,
+    "sparkline_2026": [
+      1.08,
+      1.07,
+      1.06,
+      1.04,
+      1.05,
+      1.045
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 1128670.0,
+      "errata_tco2e": 1124950.0,
+      "delta_tco2e": -3720.0,
+      "gwp_basis_delta_pct": -0.3296,
+      "statutory_breakdown_tco2e": {
+        "co2": 1045000.0,
+        "ch4_fossil": 53640.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 30030.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 1045000.0,
+        "ch4_fossil": 50580.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 29370.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "grey_clinker",
+      "year": 2026,
+      "actual_emissions_tco2e": 1128670.0,
+      "activity_t": 1200000.0,
+      "benchmark_tco2e_per_t": 0.656,
+      "free_allocation_tco2e": 787200.0,
+      "taxable_emissions_tco2e": 341470.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 27611264.2,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "grey_clinker",
+      "year": 2026,
+      "import_mass_t": 1200000.0,
+      "see_tco2e_per_t": 0.940558,
+      "is_default_value": true,
+      "mu_penal": 0.1,
+      "benchmark_cbam_tco2e_per_t": 0.666,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 1.034614,
+      "free_deduction_per_t": 0.64935,
+      "gross_liability_eur": 38057935.44,
+      "third_country_credit_eur": 1250000.0,
+      "liability_eur": 36807935.44,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 1128670.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 208803950.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1128670.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 90293600.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1128670.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 57562170.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+      "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+      "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+    ]
+  },
+  {
+    "record_id": "trace-ind-steel-006",
+    "name": "Odisha BF/BOF Flat Steel Exporter",
+    "sector": "Iron & Steel",
+    "subsector": "CN 7208 BF/BOF",
+    "country_iso3": "IND",
+    "coordinates": {
+      "lon": 85.8245,
+      "lat": 20.9517
+    },
+    "activity_t": 2400000,
+    "activity_unit": "t hot-rolled steel",
+    "product_key_ets": "hot_metal",
+    "product_key_cbam": "steel_cn7208_bf_bof",
+    "cn_code": "7208",
+    "is_eu_domestic": false,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 4820000,
+      "mass_ch4_fossil_t": 22000,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 420,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.15,
+    "sparkline_2026": [
+      4.91,
+      4.88,
+      4.85,
+      4.8,
+      4.83,
+      4.82
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 5590260.0,
+      "errata_tco2e": 5550340.0,
+      "delta_tco2e": -39920.0,
+      "gwp_basis_delta_pct": -0.7141,
+      "statutory_breakdown_tco2e": {
+        "co2": 4820000.0,
+        "ch4_fossil": 655600.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 114660.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 4820000.0,
+        "ch4_fossil": 618200.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 112140.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hot_metal",
+      "year": 2026,
+      "actual_emissions_tco2e": 5590260.0,
+      "activity_t": 2400000.0,
+      "benchmark_tco2e_per_t": 1.248,
+      "free_allocation_tco2e": 2995200.0,
+      "taxable_emissions_tco2e": 2595060.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 209836551.6,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "steel_cn7208_bf_bof",
+      "year": 2026,
+      "import_mass_t": 2400000.0,
+      "see_tco2e_per_t": 2.329275,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 1.37,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 2.329275,
+      "free_deduction_per_t": 1.33575,
+      "gross_liability_eur": 196288747.2,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 196288747.2,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 5590260.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 1034198100.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 5590260.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 447220800.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 5590260.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 285103260.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-egy-h2-007",
+    "name": "Suez Canal Grey/Blue Hydrogen Export",
+    "sector": "Hydrogen & Chemicals",
+    "subsector": "CN 2804 Hydrogen",
+    "country_iso3": "EGY",
+    "coordinates": {
+      "lon": 32.5498,
+      "lat": 29.9668
+    },
+    "activity_t": 190000,
+    "activity_unit": "t hydrogen",
+    "product_key_ets": "hydrogen",
+    "product_key_cbam": "hydrogen",
+    "cn_code": "28041000",
+    "is_eu_domestic": false,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 1510000,
+      "mass_ch4_fossil_t": 19500,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 65,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.17,
+    "sparkline_2026": [
+      1.55,
+      1.54,
+      1.53,
+      1.5,
+      1.52,
+      1.51
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 2108845.0,
+      "errata_tco2e": 2075305.0,
+      "delta_tco2e": -33540.0,
+      "gwp_basis_delta_pct": -1.5904,
+      "statutory_breakdown_tco2e": {
+        "co2": 1510000.0,
+        "ch4_fossil": 581100.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 17745.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 1510000.0,
+        "ch4_fossil": 547950.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 17355.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hydrogen",
+      "year": 2026,
+      "actual_emissions_tco2e": 2108845.0,
+      "activity_t": 190000.0,
+      "benchmark_tco2e_per_t": 7.98,
+      "free_allocation_tco2e": 1516200.0,
+      "taxable_emissions_tco2e": 592645.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 47921274.7,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "hydrogen",
+      "year": 2026,
+      "import_mass_t": 190000.0,
+      "see_tco2e_per_t": 11.099184,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 5.089,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 11.099184,
+      "free_deduction_per_t": 4.961775,
+      "gross_liability_eur": 95993989.98,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 95993989.98,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 2108845.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 390136325.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 2108845.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 168707600.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 2108845.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 107551095.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-usa-steel-008",
+    "name": "Louisiana DRI/EAF Steel Complex",
+    "sector": "Iron & Steel",
+    "subsector": "CN 7208 DRI/EAF",
+    "country_iso3": "USA",
+    "coordinates": {
+      "lon": -90.9612,
+      "lat": 30.0897
+    },
+    "activity_t": 1600000,
+    "activity_unit": "t hot-rolled steel",
+    "product_key_ets": "hot_metal",
+    "product_key_cbam": "steel_cn7208_dri_eaf",
+    "cn_code": "7208",
+    "is_eu_domestic": false,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 1190000,
+      "mass_ch4_fossil_t": 12800,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 90,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.12,
+    "sparkline_2026": [
+      1.22,
+      1.21,
+      1.2,
+      1.18,
+      1.19,
+      1.19
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 1596010.0,
+      "errata_tco2e": 1573710.0,
+      "delta_tco2e": -22300.0,
+      "gwp_basis_delta_pct": -1.3972,
+      "statutory_breakdown_tco2e": {
+        "co2": 1190000.0,
+        "ch4_fossil": 381440.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 24570.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 1190000.0,
+        "ch4_fossil": 359680.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 24030.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hot_metal",
+      "year": 2026,
+      "actual_emissions_tco2e": 1596010.0,
+      "activity_t": 1600000.0,
+      "benchmark_tco2e_per_t": 1.248,
+      "free_allocation_tco2e": 1996800.0,
+      "taxable_emissions_tco2e": 0.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 0.0,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "steel_cn7208_dri_eaf",
+      "year": 2026,
+      "import_mass_t": 1600000.0,
+      "see_tco2e_per_t": 0.997506,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 0.481,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 0.997506,
+      "free_deduction_per_t": 0.468975,
+      "gross_liability_eur": 69613908.0,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 69613908.0,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 1596010.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 295261850.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1596010.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 127680800.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1596010.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 81396510.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-esp-steel-009",
+    "name": "Bilbao Scrap/EAF Low-Carbon Mill",
+    "sector": "Iron & Steel",
+    "subsector": "CN 7208 Scrap/EAF",
+    "country_iso3": "ESP",
+    "coordinates": {
+      "lon": -2.935,
+      "lat": 43.263
+    },
+    "activity_t": 1400000,
+    "activity_unit": "t hot-rolled steel",
+    "product_key_ets": "hot_metal",
+    "product_key_cbam": "steel_cn7208_scrap_eaf",
+    "cn_code": "7208",
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 225000,
+      "mass_ch4_fossil_t": 480,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 45,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0.3
+    },
+    "ci_rel_half_width": 0.08,
+    "sparkline_2026": [
+      0.24,
+      0.23,
+      0.23,
+      0.22,
+      0.225,
+      0.225
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 258879.0,
+      "errata_tco2e": 257793.0,
+      "delta_tco2e": -1086.0,
+      "gwp_basis_delta_pct": -0.4195,
+      "statutory_breakdown_tco2e": {
+        "co2": 225000.0,
+        "ch4_fossil": 14304.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 12285.0,
+        "nf3": 0.0,
+        "sf6": 7290.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 225000.0,
+        "ch4_fossil": 13488.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 12015.0,
+        "nf3": 0.0,
+        "sf6": 7290.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hot_metal",
+      "year": 2026,
+      "actual_emissions_tco2e": 258879.0,
+      "activity_t": 1400000.0,
+      "benchmark_tco2e_per_t": 1.248,
+      "free_allocation_tco2e": 1747200.0,
+      "taxable_emissions_tco2e": 0.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 0.0,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "steel_cn7208_scrap_eaf",
+      "year": 2026,
+      "import_mass_t": 1400000.0,
+      "see_tco2e_per_t": 0.184914,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 0.072,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 0.184914,
+      "free_deduction_per_t": 0.0702,
+      "gross_liability_eur": 13220509.68,
+      "third_country_credit_eur": 0.0,
+      "liability_eur": 13220509.68,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 258879.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 47892615.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 258879.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 20710320.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 258879.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 13202829.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620"
+    ]
+  },
+  {
+    "record_id": "trace-pol-coal-010",
+    "name": "Silesia Fugitive Methane Basin",
+    "sector": "Upstream Gas & Coal",
+    "subsector": "Coal-Mine Methane",
+    "country_iso3": "POL",
+    "coordinates": {
+      "lon": 19.0238,
+      "lat": 50.2649
+    },
+    "activity_t": 9500000,
+    "activity_unit": "t ROM coal",
+    "product_key_ets": null,
+    "product_key_cbam": null,
+    "cn_code": null,
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 190000,
+      "mass_ch4_fossil_t": 118000,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 18,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.22,
+    "sparkline_2026": [
+      3.81,
+      3.74,
+      3.69,
+      3.72,
+      3.7,
+      3.71
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 3711314.0,
+      "errata_tco2e": 3510606.0,
+      "delta_tco2e": -200708.0,
+      "gwp_basis_delta_pct": -5.408,
+      "statutory_breakdown_tco2e": {
+        "co2": 190000.0,
+        "ch4_fossil": 3516400.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 4914.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 190000.0,
+        "ch4_fossil": 3315800.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 4806.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": null,
+    "valuation_eu_cbam": null,
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 3711314.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 686593090.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 3711314.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 296905120.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 3711314.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 189277014.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+    ]
+  },
+  {
+    "record_id": "trace-chn-steel-011",
+    "name": "Hebei Coastal BF/BOF Mill",
+    "sector": "Iron & Steel",
+    "subsector": "CN 7208 BF/BOF",
+    "country_iso3": "CHN",
+    "coordinates": {
+      "lon": 118.1802,
+      "lat": 39.6309
+    },
+    "activity_t": 3100000,
+    "activity_unit": "t hot-rolled steel",
+    "product_key_ets": "hot_metal",
+    "product_key_cbam": "steel_cn7208_bf_bof",
+    "cn_code": "7208",
+    "is_eu_domestic": false,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 8600000.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 5980000,
+      "mass_ch4_fossil_t": 16500,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 380,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.14,
+    "sparkline_2026": [
+      6.12,
+      6.09,
+      6.04,
+      5.99,
+      6.01,
+      5.98
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 6575440.0,
+      "errata_tco2e": 6545110.0,
+      "delta_tco2e": -30330.0,
+      "gwp_basis_delta_pct": -0.4613,
+      "statutory_breakdown_tco2e": {
+        "co2": 5980000.0,
+        "ch4_fossil": 491700.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 103740.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 5980000.0,
+        "ch4_fossil": 463650.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 101460.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": {
+      "regime": "EU_ETS_DOMESTIC",
+      "product_key": "hot_metal",
+      "year": 2026,
+      "actual_emissions_tco2e": 6575440.0,
+      "activity_t": 3100000.0,
+      "benchmark_tco2e_per_t": 1.248,
+      "free_allocation_tco2e": 3868800.0,
+      "taxable_emissions_tco2e": 2706640.0,
+      "price_eur_per_tco2e": 80.86,
+      "liability_eur": 218858910.4,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412"
+      ]
+    },
+    "valuation_eu_cbam": {
+      "regime": "EU_CBAM_BORDER",
+      "product_key": "steel_cn7208_bf_bof",
+      "year": 2026,
+      "import_mass_t": 3100000.0,
+      "see_tco2e_per_t": 2.12111,
+      "is_default_value": false,
+      "mu_penal": 0.0,
+      "benchmark_cbam_tco2e_per_t": 1.37,
+      "f_free": 0.975,
+      "effective_embedded_per_t": 2.12111,
+      "free_deduction_per_t": 1.33575,
+      "gross_liability_eur": 200417506.8,
+      "third_country_credit_eur": 8600000.0,
+      "liability_eur": 191817506.8,
+      "price_eur_per_tco2e": 82.32,
+      "annotation_refs": [
+        "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+        "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+      ]
+    },
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 6575440.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 1216456400.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 6575440.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 526035200.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 6575440.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 335347440.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+      "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit"
+    ]
+  },
+  {
+    "record_id": "trace-bra-agri-012",
+    "name": "Mato Grosso Nitrogen Fertilizer & Agri Hub",
+    "sector": "Agriculture & N2O",
+    "subsector": "Upstream N2O / CH4",
+    "country_iso3": "BRA",
+    "coordinates": {
+      "lon": -56.0979,
+      "lat": -15.6014
+    },
+    "activity_t": 2100000,
+    "activity_unit": "t ammonia/fertilizer",
+    "product_key_ets": null,
+    "product_key_cbam": null,
+    "cn_code": "3102",
+    "is_eu_domestic": false,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 420000,
+      "mass_ch4_fossil_t": 4200,
+      "mass_ch4_biogenic_t": 16500,
+      "mass_n2o_t": 4950,
+      "mass_nf3_t": 0,
+      "mass_sf6_t": 0
+    },
+    "ci_rel_half_width": 0.19,
+    "sparkline_2026": [
+      2.35,
+      2.38,
+      2.34,
+      2.31,
+      2.33,
+      2.34
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 2342010.0,
+      "errata_tco2e": 2305170.0,
+      "delta_tco2e": -36840.0,
+      "gwp_basis_delta_pct": -1.573,
+      "statutory_breakdown_tco2e": {
+        "co2": 420000.0,
+        "ch4_fossil": 125160.0,
+        "ch4_biogenic": 445500.0,
+        "n2o": 1351350.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 420000.0,
+        "ch4_fossil": 118020.0,
+        "ch4_biogenic": 445500.0,
+        "n2o": 1321650.0,
+        "nf3": 0.0,
+        "sf6": 0.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": null,
+    "valuation_eu_cbam": null,
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 2342010.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 433271850.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 2342010.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 187360800.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 2342010.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 119442510.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+    ]
+  },
+  {
+    "record_id": "trace-ita-semi-013",
+    "name": "Catania Semiconductor & Electronics Fab",
+    "sector": "Electronics & F-Gas",
+    "subsector": "NF3 / SF6 Etch",
+    "country_iso3": "ITA",
+    "coordinates": {
+      "lon": 15.0873,
+      "lat": 37.5079
+    },
+    "activity_t": 120000,
+    "activity_unit": "t wafer eq.",
+    "product_key_ets": null,
+    "product_key_cbam": null,
+    "cn_code": null,
+    "is_eu_domestic": true,
+    "is_default_value": false,
+    "third_country_carbon_credit_eur": 0.0,
+    "raw_gas_masses_t": {
+      "mass_co2_t": 115000,
+      "mass_ch4_fossil_t": 190,
+      "mass_ch4_biogenic_t": 0,
+      "mass_n2o_t": 140,
+      "mass_nf3_t": 54.0,
+      "mass_sf6_t": 8.2
+    },
+    "ci_rel_half_width": 0.16,
+    "sparkline_2026": [
+      1.31,
+      1.3,
+      1.29,
+      1.27,
+      1.28,
+      1.29
+    ],
+    "record_type": "facility_emission",
+    "source_name": "Climate TRACE V5.12.0 (CC BY 4.0 seed snapshot)",
+    "source_release_date": "2026-10-15T00:00:00Z",
+    "ingested_at": "2026-12-21T07:00:00+00:00",
+    "latency_class": "monthly_inventory",
+    "verification_status": "VERIFIED",
+    "gwp": {
+      "statutory_tco2e": 1297742.0,
+      "errata_tco2e": 1264179.0,
+      "delta_tco2e": -33563.0,
+      "gwp_basis_delta_pct": -2.5863,
+      "statutory_breakdown_tco2e": {
+        "co2": 115000.0,
+        "ch4_fossil": 5662.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 38220.0,
+        "nf3": 939600.0,
+        "sf6": 199260.0
+      },
+      "errata_breakdown_tco2e": {
+        "co2": 115000.0,
+        "ch4_fossil": 5339.0,
+        "ch4_biogenic": 0.0,
+        "n2o": 37380.0,
+        "nf3": 907200.0,
+        "sf6": 199260.0
+      },
+      "annotation_ref": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15"
+    },
+    "valuation_eu_ets": null,
+    "valuation_eu_cbam": null,
+    "valuation_scc": {
+      "central_2pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "central_2pct",
+        "discount_rate": 0.02,
+        "emissions_tco2e": 1297742.0,
+        "price_usd_per_tco2": 185.0,
+        "liability_usd": 240082270.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "give_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "give_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1297742.0,
+        "price_usd_per_tco2": 80.0,
+        "liability_usd": 103819360.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      },
+      "legacy_3pct": {
+        "regime": "SCC_RFF_GIVE",
+        "preset": "legacy_3pct",
+        "discount_rate": 0.03,
+        "emissions_tco2e": 1297742.0,
+        "price_usd_per_tco2": 51.0,
+        "liability_usd": 66184842.0,
+        "caveat_annotation_ref": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+        "annotation_refs": [
+          "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+        ]
+      }
+    },
+    "annotation_refs": [
+      "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "urn:carbonrisk:anno:2022:rff-give-omitted-damages"
+    ]
+  }
+]

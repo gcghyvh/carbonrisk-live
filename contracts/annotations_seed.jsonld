@@ -1,0 +1,159 @@
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "urn:carbonrisk:collection:seed-annotations-2026",
+  "type": "AnnotationCollection",
+  "label": "CarbonRisk Live Seeded Provenance, Legal & Scientific Errata Annotations",
+  "total": 6,
+  "items": [
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "urn:carbonrisk:anno:2026:eu-ets-ir-2026-1412",
+      "type": "Annotation",
+      "motivation": "legal-compliance",
+      "created": "2026-12-21T00:00:00Z",
+      "creator": {
+        "id": "https://carbonrisk.live/system",
+        "type": "Software",
+        "name": "CarbonRisk Verification Engine"
+      },
+      "body": {
+        "type": "TextualBody",
+        "value": "Commission Implementing Regulation (EU) 2026/1412 (adopted June 26, 2026) sets 52 revised Phase 4 (2026-2030) EU ETS domestic free-allocation benchmarks: hot metal 1.248, grey clinker 0.656, unwrought unalloyed aluminium 1.423, and hydrogen 7.980 tCO2e/t. Must NEVER be substituted for CBAM import benchmarks.",
+        "format": "text/plain",
+        "source": "https://eur-lex.europa.eu/eli/reg_impl/2026/1412/oj/eng"
+      },
+      "target": {
+        "source": "https://carbonrisk.live/contracts/benchmarks_eu_ets_2026.json",
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "benchmarks_tco2e_per_t"
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "urn:carbonrisk:anno:2026:cbam-ir-2025-2620",
+      "type": "Annotation",
+      "motivation": "legal-compliance",
+      "created": "2026-12-21T00:00:00Z",
+      "creator": {
+        "id": "https://carbonrisk.live/system",
+        "type": "Software",
+        "name": "CarbonRisk Verification Engine"
+      },
+      "body": {
+        "type": "TextualBody",
+        "value": "Commission Implementing Regulation (EU) 2025/2620 establishes CBAM free-allocation adjustment benchmarks across 570 CN codes: grey clinker 0.666, pure hydrogen 5.089 (56.8% divergence vs EU ETS), and CN 7208 hot-rolled steel at 1.370 (BF/BOF), 0.481 (DRI/EAF), and 0.072 (scrap/EAF) tCO2e/t.",
+        "format": "text/plain",
+        "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en"
+      },
+      "target": {
+        "source": "https://carbonrisk.live/contracts/benchmarks_cbam_2026.json",
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "benchmarks_tco2e_per_t"
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "urn:carbonrisk:anno:2026:cbam-ir-2026-1740-cement-penalty",
+      "type": "Annotation",
+      "motivation": "legal-compliance",
+      "created": "2026-12-21T00:00:00Z",
+      "creator": {
+        "id": "https://carbonrisk.live/system",
+        "type": "Software",
+        "name": "CarbonRisk Verification Engine"
+      },
+      "body": {
+        "type": "TextualBody",
+        "value": "Commission Implementing Regulation (EU) 2026/1740 (adopted July 20, 2026) corrects base CBAM default values under IR 2025/2621 and mandates a +10% penal default mark-up on cement imports in 2026, escalating to +20% effective January 1, 2027.",
+        "format": "text/plain",
+        "source": "https://www.cbamjournal.com/post/eu-cbam-for-cement-importers-2026-2027"
+      },
+      "target": {
+        "source": "https://carbonrisk.live/contracts/benchmarks_cbam_2026.json",
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "cement_default_penalty_markup"
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "urn:carbonrisk:anno:2026:cbam-ir-2026-2498-third-country-credit",
+      "type": "Annotation",
+      "motivation": "legal-compliance",
+      "created": "2026-12-21T00:00:00Z",
+      "creator": {
+        "id": "https://carbonrisk.live/system",
+        "type": "Software",
+        "name": "CarbonRisk Verification Engine"
+      },
+      "body": {
+        "type": "TextualBody",
+        "value": "Commission Implementing Regulation (EU) 2026/2498 governs deduction rules for verified carbon prices effectively paid in the country of origin (Credit_third_country) against gross CBAM certificate surrender obligations.",
+        "format": "text/plain",
+        "source": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-legislation-and-guidance_en"
+      },
+      "target": {
+        "source": "https://carbonrisk.live/contracts/benchmarks_cbam_2026.json",
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "third_country_credit_regulation"
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "urn:carbonrisk:anno:2025:ipcc-ar6-errata-table-7-15",
+      "type": "Annotation",
+      "motivation": "scientific-errata",
+      "created": "2026-12-21T00:00:00Z",
+      "creator": {
+        "id": "https://carbonrisk.live/system",
+        "type": "Software",
+        "name": "CarbonRisk Verification Engine"
+      },
+      "body": {
+        "type": "TextualBody",
+        "value": "IPCC AR6 WGI Errata (Version 7 October 2025), Table 7.15 adjusts CO2 radiative efficiency from 1.33e-5 to 1.39e-5 W m-2 ppb-1, shifting GWP-100 for fossil CH4 from 29.8 to 28.1 (-5.70%), N2O from 273 to 267 (-2.20%), and NF3 from 17,400 to 16,800 (-3.45%). GHG Protocol v2.0 (Aug 2024), ESRS E1, and CDP retain the 2021 AR6 statutory values.",
+        "format": "text/plain",
+        "source": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Errata.pdf"
+      },
+      "target": {
+        "source": "https://carbonrisk.live/contracts/gwp100_bases.json",
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "bases/science_ipcc_ar6_errata_2025"
+        }
+      }
+    },
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "urn:carbonrisk:anno:2022:rff-give-omitted-damages",
+      "type": "Annotation",
+      "motivation": "provenance-audit",
+      "created": "2026-12-21T00:00:00Z",
+      "creator": {
+        "id": "https://carbonrisk.live/system",
+        "type": "Software",
+        "name": "CarbonRisk Verification Engine"
+      },
+      "body": {
+        "type": "TextualBody",
+        "value": "RFF GIVE Social Cost of Carbon ($185/tCO2 at 2.0% Ramsey discount; sensitivity toggles $80/tCO2 at 3.0% and $51/tCO2 legacy baseline) omits critical climate damage channels: ocean acidification, urban heat island intensification, and abrupt biodiversity/ecosystem collapse. Treat figures as conservative lower bounds on physical externality.",
+        "format": "text/plain",
+        "source": "https://www.resources.org/archives/the-social-cost-of-carbon-reaching-a-new-estimate/"
+      },
+      "target": {
+        "source": "https://carbonrisk.live/quant/valuation.py",
+        "selector": {
+          "type": "FragmentSelector",
+          "value": "SCCValuation"
+        }
+      }
+    }
+  ]
+}
