@@ -1,12 +1,14 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import { Download } from "lucide-react";
 import { geoCentroid, geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import type { Feature, FeatureCollection, Geometry } from "geojson";
 import worldAtlas from "world-atlas/countries-110m.json";
 import { useCarbonRisk } from "@/context/CarbonRiskContext";
+import { downloadSvgMapPosterPng } from "@/lib/exportCard";
 import type { GlobalCountryRecord, MapMetricKey } from "@/lib/types";
 
 interface MetricConfig {
@@ -108,20 +110,51 @@ const METRICS: MetricConfig[] = [
   },
 ];
 
-const RAMP_STOPS: Array<[number, [number, number, number]]> = [
-  [0.0, [26, 36, 48]],
-  [0.22, [34, 71, 88]],
-  [0.45, [52, 118, 119]],
-  [0.68, [109, 174, 134]],
-  [0.86, [202, 214, 120]],
-  [1.0, [246, 233, 184]],
-];
+const MAP_PALETTES = [
+  {
+    id: "luminance",
+    label: "Luminance Gold",
+    swatch: "#E8C77B",
+    stops: [
+      [0.0, [26, 36, 48]],
+      [0.22, [34, 71, 88]],
+      [0.45, [52, 118, 119]],
+      [0.68, [109, 174, 134]],
+      [0.86, [202, 214, 120]],
+      [1.0, [246, 233, 184]],
+    ] as Array<[number, [number, number, number]]>,
+  },
+  {
+    id: "terracotta",
+    label: "Warm Terracotta",
+    swatch: "#E07A5F",
+    stops: [
+      [0.0, [28, 28, 34]],
+      [0.3, [76, 49, 49]],
+      [0.6, [154, 79, 64]],
+      [0.85, [224, 122, 95]],
+      [1.0, [246, 206, 175]],
+    ] as Array<[number, [number, number, number]]>,
+  },
+  {
+    id: "monsoon",
+    label: "Monsoon Teal",
+    swatch: "#5CB8B2",
+    stops: [
+      [0.0, [22, 30, 38]],
+      [0.3, [30, 62, 74]],
+      [0.6, [54, 122, 126]],
+      [0.85, [92, 184, 178]],
+      [1.0, [206, 240, 232]],
+    ] as Array<[number, [number, number, number]]>,
+  },
+] as const;
 
-function sampleLuminanceColor(t: number): string {
+function sampleRampColor(t: number, stops: Array<[number, [number, number, number]]>): string {
   const clamped = Math.max(0, Math.min(1, t));
-  for (let i = 1; i < RAMP_STOPS.length; i++) {
-    const [t1, c1] = RAMP_STOPS[i - 1];
-    const [t2, c2] = RAMP_STOPS[i];
+  for (let i = 1; i < stops.length; i++) {
+    const [t1, c1] = stops[i - 1];
+    const [t2, c2] = stops[i];
     if (clamped <= t2) {
       const f = (clamped - t1) / Math.max(t2 - t1, 1e-6);
       const r = Math.round(c1[0] + (c2[0] - c1[0]) * f);
@@ -130,7 +163,8 @@ function sampleLuminanceColor(t: number): string {
       return `rgb(${r}, ${g}, ${b})`;
     }
   }
-  return "rgb(246, 233, 184)";
+  const last = stops[stops.length - 1][1];
+  return `rgb(${last[0]}, ${last[1]}, ${last[2]})`;
 }
 
 const SVG_WIDTH = 960;
@@ -139,6 +173,9 @@ const SVG_HEIGHT = 480;
 export function GlobalChoroplethMap() {
   const { bundle, mapMetric, setMapMetric, selectedCountry, setSelectedCountry, setSelectedCoords } = useCarbonRisk();
   const [indiaOfficial, setIndiaOfficial] = useState<Feature<Geometry> | null>(null);
+  const [paletteId, setPaletteId] = useState<(typeof MAP_PALETTES)[number]["id"]>("luminance");
+  const svgRef = useRef<SVGSVGElement | null>(null);
+  const activePalette = MAP_PALETTES.find((p) => p.id === paletteId) ?? MAP_PALETTES[0];
   const [hovered, setHovered] = useState<{
     name: string;
     record?: GlobalCountryRecord;
@@ -217,14 +254,27 @@ export function GlobalChoroplethMap() {
   const indiaRec = byNumericId.get("356");
   const indiaVal = indiaRec ? metricCfg.getValue(indiaRec) : null;
   const indiaFill =
-    indiaVal !== null && Number.isFinite(indiaVal) ? sampleLuminanceColor(normalize(indiaVal)) : "#181C23";
+    indiaVal !== null && Number.isFinite(indiaVal)
+      ? sampleRampColor(normalize(indiaVal), activePalette.stops)
+      : "#181C23";
   const indiaSelected = Boolean(indiaRec && selectedCountry?.iso3 === "IND");
 
   const labeledCountries = bundle.globalCountries.filter(
     (c) => c.show_label && c.label_lon != null && c.label_lat != null
   );
-  const gradientCss =
-    "linear-gradient(90deg, rgb(26,36,48) 0%, rgb(34,71,88) 22%, rgb(52,118,119) 45%, rgb(109,174,134) 68%, rgb(202,214,120) 86%, rgb(246,233,184) 100%)";
+  const gradientCss = `linear-gradient(90deg, ${activePalette.stops
+    .map(([pos, [r, g, b]]) => `rgb(${r},${g},${b}) ${Math.round(pos * 100)}%`)
+    .join(", ")})`;
+
+  const topCountry = useMemo(() => {
+    let best: { name: string; val: number } | null = null;
+    for (const c of bundle.globalCountries) {
+      const v = metricCfg.getValue(c);
+      if (v == null || !Number.isFinite(v)) continue;
+      if (!best || v > best.val) best = { name: c.name, val: v };
+    }
+    return best;
+  }, [bundle, metricCfg]);
 
   const offsetMap: Record<string, [number, number]> = {
     SAU: [-8, 2],
@@ -243,26 +293,73 @@ export function GlobalChoroplethMap() {
       aria-label="Global Carbon Luminance Choropleth"
       className="flex flex-col rounded-lg border border-[#262B34] bg-[#161920] p-4"
     >
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+      <div className="mb-3 flex flex-wrap items-start justify-between gap-3">
         <div>
-          <h2 className="text-sm font-semibold text-[#EDEDEE]">Global Atlas</h2>
-          <p className="text-xs text-[#8E95A2]">{metricCfg.description}</p>
+          <div className="flex flex-wrap items-center gap-2">
+            <h2 className="text-sm font-semibold text-[#EDEDEE]">{metricCfg.label}</h2>
+            {topCountry && (
+              <span className="rounded bg-[#0F1115] px-1.5 py-0.5 font-mono text-[10px] text-[#E8C77B]">
+                Highest: {topCountry.name} ({metricCfg.format(topCountry.val)})
+              </span>
+            )}
+          </div>
+          <p className="mt-0.5 text-xs text-[#8E95A2]">
+            {indiaVal != null ? `India: ${metricCfg.format(indiaVal)} · ` : ""}
+            {metricCfg.description}
+          </p>
         </div>
 
-        <label className="flex items-center gap-2 text-xs text-[#8E95A2]">
-          <span className="sr-only">Select map parameter</span>
-          <select
-            value={mapMetric}
-            onChange={(e) => setMapMetric(e.target.value as MapMetricKey)}
-            className="rounded border border-[#2F3643] bg-[#0F1115] px-2.5 py-1.5 text-xs text-[#EDEDEE] focus:border-[#E8C77B] focus:outline-none"
-          >
-            {METRICS.map((m) => (
-              <option key={m.key} value={m.key}>
-                {m.label}
-              </option>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-1" title="Color ramp palette">
+            {MAP_PALETTES.map((p) => (
+              <button
+                key={p.id}
+                type="button"
+                aria-label={p.label}
+                title={p.label}
+                onClick={() => setPaletteId(p.id)}
+                className={`h-3.5 w-3.5 rounded-full border transition-transform ${
+                  paletteId === p.id ? "scale-110 border-[#EDEDEE]" : "border-[#2F3643]"
+                }`}
+                style={{ backgroundColor: p.swatch }}
+              />
             ))}
-          </select>
-        </label>
+          </div>
+
+          <label className="flex items-center gap-2 text-xs text-[#8E95A2]">
+            <span className="sr-only">Select map parameter</span>
+            <select
+              value={mapMetric}
+              onChange={(e) => setMapMetric(e.target.value as MapMetricKey)}
+              className="rounded border border-[#2F3643] bg-[#0F1115] px-2.5 py-1.5 text-xs text-[#EDEDEE] focus:border-[#E8C77B] focus:outline-none"
+            >
+              {METRICS.map((m) => (
+                <option key={m.key} value={m.key}>
+                  {m.label}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <button
+            type="button"
+            title="Download poster PNG"
+            onClick={() => {
+              if (!svgRef.current) return;
+              downloadSvgMapPosterPng(
+                svgRef.current,
+                `cavea-atlas-${mapMetric}.png`,
+                metricCfg.label,
+                metricCfg.description,
+                `Range: ${metricCfg.format(minVal)} → ${metricCfg.format(maxVal)} · ${reportedCount}/${bundle.globalCountries.length} reporting`
+              );
+            }}
+            className="inline-flex items-center gap-1 rounded border border-[#2F3643] bg-[#0F1115] px-2 py-1.5 text-[11px] text-[#C4C9D4] hover:border-[#3A4150] hover:text-[#EDEDEE]"
+          >
+            <Download className="h-3 w-3" />
+            <span className="hidden sm:inline">PNG</span>
+          </button>
+        </div>
       </div>
 
       <div
@@ -270,6 +367,7 @@ export function GlobalChoroplethMap() {
         onMouseLeave={() => setHovered(null)}
       >
         <svg
+          ref={svgRef}
           viewBox={`0 0 ${SVG_WIDTH} ${SVG_HEIGHT}`}
           className="block h-auto w-full select-none"
           role="img"
@@ -285,7 +383,7 @@ export function GlobalChoroplethMap() {
               const val = rec ? metricCfg.getValue(rec) : null;
               const fill =
                 val !== null && Number.isFinite(val)
-                  ? sampleLuminanceColor(normalize(val))
+                  ? sampleRampColor(normalize(val), activePalette.stops)
                   : "#181C23";
               const fallbackName = feat.properties?.name ?? "Unmonitored territory";
 
