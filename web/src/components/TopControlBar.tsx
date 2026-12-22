@@ -5,9 +5,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const NAV_LINKS = [
-  { href: "/dashboard", label: "Dashboard" },
-  { href: "/methodology", label: "Methodology" },
-  { href: "/credits", label: "Sources" },
+  { href: "/dashboard", label: "Atlas" },
+  { href: "/verify", label: "Verify" },
+  { href: "/lab", label: "Lab" },
+  { href: "/pulse", label: "Pulse" },
 ];
 
 export function TopControlBar() {
@@ -17,7 +18,7 @@ export function TopControlBar() {
     <header className="sticky top-0 z-40 border-b border-[#262B34] bg-[#0F1115]/95 backdrop-blur">
       <div className="mx-auto flex max-w-[1360px] items-center justify-between gap-4 px-4 py-2.5">
         <Link href="/dashboard" className="font-mono text-sm font-semibold tracking-tight text-[#EDEDEE]">
-          CarbonRisk<span className="text-[#8E95A2]">.live</span>
+          cavea<span className="text-[#8E95A2]">.in</span>
         </Link>
 
         <nav aria-label="Primary" className="flex items-center gap-5">

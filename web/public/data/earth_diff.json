@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-12-22T08:12:44+00:00",
+  "release_tag": "data-v2026-12-22",
+  "event_count": 18,
+  "events": [
+    {
+      "id": "noaa-co2-2026-11",
+      "category": "atmosphere",
+      "severity": "info",
+      "title": "Mauna Loa CO\u2082 reached 429.18 ppm",
+      "detail": "Period 2026-11 (+2.72 ppm YoY baseline).",
+      "source_name": "NOAA GML",
+      "source_url": "https://gml.noaa.gov/ccgg/trends/",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "noaa-ch4-2026-08",
+      "category": "atmosphere",
+      "severity": "info",
+      "title": "Global atmospheric CH\u2084 at 1933.7 ppb",
+      "detail": "Period 2026-08 (+2.4 ppb YoY).",
+      "source_name": "NOAA GML",
+      "source_url": "https://gml.noaa.gov/ccgg/trends_ch4/",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "mover-KAZ-2024",
+      "category": "trend_shift",
+      "severity": "watch",
+      "iso3": "KAZ",
+      "title": "Kazakhstan CO\u2082 shifted +6.6% YoY",
+      "detail": "Aligned 2024 CO\u2082: 285.0 Mt \u00b7 Per capita: 14.87 t \u00b7 Status: CONFIRMED.",
+      "source_name": "OWID / GCP",
+      "source_url": "https://ourworldindata.org/co2/country/kazakhstan",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "mover-VNM-2024",
+      "category": "trend_shift",
+      "severity": "watch",
+      "iso3": "VNM",
+      "title": "Vietnam CO\u2082 shifted +4.8% YoY",
+      "detail": "Aligned 2024 CO\u2082: 364.0 Mt \u00b7 Per capita: 3.69 t \u00b7 Status: MODERATE_VARIANCE.",
+      "source_name": "OWID / GCP",
+      "source_url": "https://ourworldindata.org/co2/country/vietnam",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "mover-TWN-2024",
+      "category": "trend_shift",
+      "severity": "positive",
+      "iso3": "TWN",
+      "title": "Taiwan CO\u2082 shifted -4.7% YoY",
+      "detail": "Aligned 2024 CO\u2082: 272.1 Mt \u00b7 Per capita: 10.82 t \u00b7 Status: CONFIRMED.",
+      "source_name": "OWID / GCP",
+      "source_url": "https://ourworldindata.org/co2/country/taiwan",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "mover-ARE-2024",
+      "category": "trend_shift",
+      "severity": "watch",
+      "iso3": "ARE",
+      "title": "UAE CO\u2082 shifted +4.4% YoY",
+      "detail": "Aligned 2024 CO\u2082: 225.3 Mt \u00b7 Per capita: 20.74 t \u00b7 Status: DIVERGENT.",
+      "source_name": "OWID / GCP",
+      "source_url": "https://ourworldindata.org/co2/country/uae",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "mover-TUR-2024",
+      "category": "trend_shift",
+      "severity": "watch",
+      "iso3": "TUR",
+      "title": "T\u00fcrkiye CO\u2082 shifted +3.9% YoY",
+      "detail": "Aligned 2024 CO\u2082: 467.8 Mt \u00b7 Per capita: 5.54 t \u00b7 Status: CONFIRMED.",
+      "source_name": "OWID / GCP",
+      "source_url": "https://ourworldindata.org/co2/country/turkey",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "mover-IDN-2024",
+      "category": "trend_shift",
+      "severity": "watch",
+      "iso3": "IDN",
+      "title": "Indonesia CO\u2082 shifted +3.8% YoY",
+      "detail": "Aligned 2024 CO\u2082: 812.2 Mt \u00b7 Per capita: 2.88 t \u00b7 Status: DIVERGENT.",
+      "source_name": "OWID / GCP",
+      "source_url": "https://ourworldindata.org/co2/country/indonesia",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "div-ARE-2024",
+      "category": "discrepancy",
+      "severity": "alert",
+      "iso3": "ARE",
+      "title": "UAE: 48.7% disagreement across official CO\u2082 sources",
+      "detail": "Range 201\u2013310 Mt (LULUCF: -0 Mt).",
+      "source_name": "Climate TRACE vs EDGAR vs GCP",
+      "source_url": "https://climatetrace.org/inventory?country=ARE&year_from=2024&year_to=2024",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "div-NLD-2024",
+      "category": "discrepancy",
+      "severity": "alert",
+      "iso3": "NLD",
+      "title": "Netherlands: 47.8% disagreement across official CO\u2082 sources",
+      "detail": "Range 115\u2013172 Mt (LULUCF: +4 Mt).",
+      "source_name": "Climate TRACE vs EDGAR vs GCP",
+      "source_url": "https://climatetrace.org/inventory?country=NLD&year_from=2024&year_to=2024",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "div-QAT-2024",
+      "category": "discrepancy",
+      "severity": "alert",
+      "iso3": "QAT",
+      "title": "Qatar: 46.5% disagreement across official CO\u2082 sources",
+      "detail": "Range 101\u2013164 Mt (LULUCF: +0 Mt).",
+      "source_name": "Climate TRACE vs EDGAR vs GCP",
+      "source_url": "https://climatetrace.org/inventory?country=QAT&year_from=2024&year_to=2024",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "div-DZA-2024",
+      "category": "discrepancy",
+      "severity": "alert",
+      "iso3": "DZA",
+      "title": "Algeria: 38.7% disagreement across official CO\u2082 sources",
+      "detail": "Range 186\u2013265 Mt (LULUCF: +1 Mt).",
+      "source_name": "Climate TRACE vs EDGAR vs GCP",
+      "source_url": "https://climatetrace.org/inventory?country=DZA&year_from=2024&year_to=2024",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "div-UKR-2024",
+      "category": "discrepancy",
+      "severity": "alert",
+      "iso3": "UKR",
+      "title": "Ukraine: 38.4% disagreement across official CO\u2082 sources",
+      "detail": "Range 118\u2013170 Mt (LULUCF: +7 Mt).",
+      "source_name": "Climate TRACE vs EDGAR vs GCP",
+      "source_url": "https://climatetrace.org/inventory?country=UKR&year_from=2024&year_to=2024",
+      "timestamp": "2026-12-22T08:12:44+00:00"
+    },
+    {
+      "id": "paper-live-001",
+      "category": "research",
+      "severity": "info",
+      "title": "Indexed (UNVERIFIED_QUALITATIVE): Life Cycle Assessment and Energy Efficiency Analysis of Steel Production Processes in Ni",
+      "detail": "Sector: Iron & Steel \u00b7 RCS 30.5 \u00b7 OpenAlex API (live).",
+      "source_name": "DOI",
+      "source_url": "https://doi.org/10.5281/zenodo.21060057",
+      "timestamp": "2026-12-21T16:38:15+00:00"
+    },
+    {
+      "id": "paper-live-002",
+      "category": "research",
+      "severity": "info",
+      "title": "Indexed (UNVERIFIED_QUALITATIVE): Minimising upfront carbon emissions of steel-framed modular housing: A case study",
+      "detail": "Sector: Iron & Steel \u00b7 RCS 14.0 \u00b7 OpenAlex API (live).",
+      "source_name": "DOI",
+      "source_url": "https://doi.org/10.1016/j.jobe.2023.106707",
+      "timestamp": "2026-12-21T16:38:15+00:00"
+    },
+    {
+      "id": "paper-live-003",
+      "category": "research",
+      "severity": "info",
+      "title": "Indexed (UNVERIFIED_QUALITATIVE): Carbon Emission Disclosure, Reliability, and the Embodied Carbon Gap in Indonesian Const",
+      "detail": "Sector: Iron & Steel \u00b7 RCS 30.5 \u00b7 OpenAlex API (live).",
+      "source_name": "DOI",
+      "source_url": "https://doi.org/10.70716/emis.v4i4.1084",
+      "timestamp": "2026-12-21T16:38:15+00:00"
+    },
+    {
+      "id": "paper-live-004",
+      "category": "research",
+      "severity": "info",
+      "title": "Indexed (UNVERIFIED_QUALITATIVE): A Conceptual Framework for an AI-Enabled Digital Twin Platform LCA for Megaconstruction ",
+      "detail": "Sector: Iron & Steel \u00b7 RCS 30.5 \u00b7 OpenAlex API (live).",
+      "source_name": "DOI",
+      "source_url": "https://doi.org/10.3390/environments13090491",
+      "timestamp": "2026-12-21T16:38:15+00:00"
+    },
+    {
+      "id": "paper-live-005",
+      "category": "research",
+      "severity": "info",
+      "title": "Indexed (UNVERIFIED_QUALITATIVE): Carbon Footprint Analysis of Cement Production in India",
+      "detail": "Sector: Cement & Clinker \u00b7 RCS 30.5 \u00b7 OpenAlex API (live).",
+      "source_name": "DOI",
+      "source_url": "https://doi.org/10.5109/7326930",
+      "timestamp": "2026-12-21T16:38:15+00:00"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:38:15+00:00",
+  "generated_at": "2026-12-22T08:12:44+00:00",
   "aligned_year": 2024,
   "files": {
     "global_countries.json": {
@@ -25,6 +25,27 @@
     "research_ledger.json": {
       "bytes": 47232,
       "sha256": "7dc9b3671f9cbbfb093f17967339f454e4b659a38d2ba802053c0f5585edb3b6"
+    },
+    "lake/world_panel_2000_2025.parquet": {
+      "bytes": 375772,
+      "sha256": "deb7cc51419d18d698112462dc9ac2900e4e12696384f252b76343bc92770137"
+    },
+    "lab_panel_compact.json": {
+      "bytes": 64830,
+      "sha256": "1a0966529d6e3d1ce47bd181d1bca9220e7a05e3038bd61566752e6278e09667"
+    },
+    "earth_diff.json": {
+      "bytes": 8204,
+      "sha256": "e464d8eef8be0cf4d078eab88945cef2e080dd02e88b11a7c0f652bba457c892"
     }
-  }
+  },
+  "release_tag": "data-v2026-12-22",
+  "sanity_gate": {
+    "passed": true,
+    "country_count": 163,
+    "year_mismatches": 0,
+    "total_co2_gt": 38.57,
+    "india_official_boundary": true
+  },
+  "panel_rows": 4238
 }

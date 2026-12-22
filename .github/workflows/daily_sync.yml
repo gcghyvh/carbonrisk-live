@@ -46,5 +46,8 @@ jobs:
       - name: Ingest live peer-reviewed literature (OpenAlex $0.20 cap + Crossref fallback)
         run: python pipeline/ingest_live_literature.py
 
-      - name: Run full verification suite (Gates 1-4 + corroboration + correlated VaR)
+      - name: Build atomic Parquet data lake, Earth Diff feed & sanity gate
+        run: python pipeline/build_cavea_lake.py
+
+      - name: Run full verification suite (Gates 1-4 + corroboration + correlated VaR + lake sanity)
         run: pytest --cov=quant --cov-report=term-missing
